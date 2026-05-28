@@ -23,3 +23,19 @@ Hi, I’m a fresh IT graduate aspiring Software Developer. I have experience bui
 
 ◉ Contact
 Marlon.royalty@gmail.com
+
+
+
+## Technologies & Tools
+
+![HMTL]https://img.shields.io/buildkite/:identifier
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
